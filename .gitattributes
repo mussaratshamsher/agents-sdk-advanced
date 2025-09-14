@@ -1,0 +1,12 @@
+# Set default behavior to automatically handle text files and normalize line endings.
+* text=auto eol=lf
+
+# Explicitly declare text files to ensure they are normalized.
+*.py text
+*.toml text
+*.lock text
+*.gitignore text
+*.python-version text
+
+# Mark binary files to prevent any line ending conversion.
+*.pdf binary
