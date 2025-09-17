@@ -9,10 +9,10 @@ class MyRunHooks(RunHooks):
         print("Agent RunHook started")
         print("Agent Name: ", agent.name)
 
-    async def on_agent_end(self, context: RunContextWrapper, agent:Agent, output:Any) ->None:
-        """Called after the agent is invoked"""
-        print("Agent RunHook ended")
-        print("Agent Name: ", agent.name)
+    # async def on_agent_end(self, context: RunContextWrapper, agent:Agent, output:Any) ->None:
+    #     """Called after the agent is invoked"""
+    #     print("Agent RunHook ended")
+    #     print("Agent Name: ", agent.name)
 
     # async def on_handoff(self, context: RunContextWrapper, from_agent: Agent, to_agent: Agent) -> None:
     #     """Called when a handoff occurs."""

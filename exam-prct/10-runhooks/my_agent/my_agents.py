@@ -22,13 +22,13 @@ math_assistant = Agent(
     name="Math Assistant",
     instructions="You are helpful Teacher.",
     model=model,
-    # tools=[Multiply],
-    # handoff_description="this is a good Math teacher", 
+    tools=[Multiply],
+    handoff_description="this is a good Math teacher", 
 )
 
 assistant = Agent(
     name="Assistant",
     instructions="You are helpful assistant.",
     model=model,
-    # handoffs=[math_assistant]
+    handoffs=[math_assistant]
 )

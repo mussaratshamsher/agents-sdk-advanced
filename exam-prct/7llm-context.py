@@ -44,7 +44,7 @@ class UserInfo:
     name: str
     id: int
 
-#Function to dynamically create personalized LLM instructtions 
+#Function to dynamically create personalized LLM instructions 
 
 # What are dynamic instructions?
 # Instructions that are not fixed, but generated at runtime using a function.
