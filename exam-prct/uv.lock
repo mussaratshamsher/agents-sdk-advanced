@@ -2,6 +2,43 @@ version = 1
 revision = 3
 requires-python = ">=3.13"
 
+[manifest]
+members = [
+    "10-agent-hooks",
+    "10-runhooks",
+    "exam-prct",
+]
+
+[[package]]
+name = "10-agent-hooks"
+version = "0.1.0"
+source = { virtual = "10-agent-hooks" }
+dependencies = [
+    { name = "openai-agents" },
+    { name = "python-dotenv" },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "openai-agents", specifier = ">=0.2.11" },
+    { name = "python-dotenv", specifier = ">=1.1.1" },
+]
+
+[[package]]
+name = "10-runhooks"
+version = "0.1.0"
+source = { virtual = "10-runhooks" }
+dependencies = [
+    { name = "openai-agents" },
+    { name = "python-dotenv" },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "openai-agents", specifier = ">=0.2.11" },
+    { name = "python-dotenv", specifier = ">=1.1.1" },
+]
+
 [[package]]
 name = "annotated-types"
 version = "0.7.0"
